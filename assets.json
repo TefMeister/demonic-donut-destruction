@@ -1,0 +1,452 @@
+{
+ "about": "Every Meshy model made for Demonic Donut Destruction: which are in the game, since when, and as what. tools/make_cards.py makes a card per used model in images/meshy/.",
+ "assets": [
+  {
+   "id": "gun_glock",
+   "name": "Gun 1 of 18: PISTOL",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_this_little_rust_on_the_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_this_little_rust_on_the_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_glock",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_silver",
+   "name": "Gun 2 of 18: SILVER PISTOL",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_pistol_with_a_silver_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_pistol_with_a_silver_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_silver",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_revolver",
+   "name": "Gun 3 of 18: REVOLVER",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_revolver_like_on_the_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_revolver_like_on_the_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_revolver",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_taped",
+   "name": "Gun 4 of 18: TAPED SAWN-OFF",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_worn_and_weathered_tape_on_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_worn_and_weathered_tape_on_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_taped",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_sawnoff",
+   "name": "Gun 5 of 18: DOUBLE BARREL",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_model_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_model_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_sawnoff",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_mac",
+   "name": "Gun 6 of 18: MACHINE PISTOL",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_MQ11_Submachine_Gun_3D_20261115_image-to-3d-texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_MQ11_Submachine_Gun_3D_20261115_image-to-3d-texture.glb",
+   "view": "gun",
+   "cube": "gun_mac",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_uzi",
+   "name": "Gun 7 of 18: UZI",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_large_uzi_machine_gun_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_large_uzi_machine_gun_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_uzi",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_pump",
+   "name": "Gun 8 of 18: PUMP SHOTGUN",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_pump_action_shotgun_with_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_pump_action_shotgun_with_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_pump",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_tommy",
+   "name": "Gun 9 of 18: TOMMY GUN",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_tommy_gun_that_has_seen_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_tommy_gun_that_has_seen_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_tommy",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_fal",
+   "name": "Gun 10 of 18: BATTLE RIFLE",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_ashes_fal_rifle_3d_20261115_image-to-3d-texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_ashes_fal_rifle_3d_20261115_image-to-3d-texture.glb",
+   "view": "gun",
+   "cube": "gun_fal",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_m16",
+   "name": "Gun 11 of 18: BURST RIFLE",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_military_rifle_that_has_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_military_rifle_that_has_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_m16",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_m4",
+   "name": "Gun 12 of 18: ASSAULT RIFLE",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_military_rifle_that_has_20261127_texture (1).glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_military_rifle_that_has_20261127_texture (1).glb",
+   "view": "gun",
+   "cube": "gun_m4",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_steamflamer",
+   "name": "Gun 13 of 18: FLAMETHROWER",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_napalm_gun_model_20261115_image-to-3d-texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_napalm_gun_model_20261115_image-to-3d-texture.glb",
+   "view": "gun",
+   "cube": "gun_steamflamer",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_drum",
+   "name": "Gun 14 of 18: DRUM SHOTGUN",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_cyborg_cyberpunk_weapon_20261129_texture_remesh_tri.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_cyborg_cyberpunk_weapon_20261129_texture_remesh_tri.glb",
+   "view": "gun",
+   "cube": "gun_drum",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_cyber",
+   "name": "Gun 15 of 18: SMART RIFLE",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_create_a_futuristic_cyberpunk_20261128_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_create_a_futuristic_cyberpunk_20261128_texture.glb",
+   "view": "gun",
+   "cube": "gun_cyber",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_napalm",
+   "name": "Gun 16 of 18: NAPALM CANNON",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_create_a_robust_metal_napalm_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_create_a_robust_metal_napalm_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_napalm",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_cannon",
+   "name": "Gun 17 of 18: ARC CANNON",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_futuristic_weapon_called_a_20261128_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_futuristic_weapon_called_a_20261128_texture.glb",
+   "view": "gun",
+   "cube": "gun_cannon",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "gun_laser",
+   "name": "Gun 18 of 18: LASER",
+   "kind": "gun",
+   "meshy_file": "Meshy_AI_please_make_a_black_lazer_gun_with_red_20261127_texture.glb",
+   "meshy": "Downloads/Demonic donut destruction guns and stuff/Meshy_AI_please_make_a_black_lazer_gun_with_red_20261127_texture.glb",
+   "view": "gun",
+   "cube": "gun_laser",
+   "in_game": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "commit": "fb4ede6",
+     "what": "put in the game as the Meshy model itself, cleaned in Blender (logos and engravings painted over, the shell guard kept on the right side only, slimmed for a browser)"
+    },
+    {
+     "date": "2026-12-06",
+     "commit": "273eb87",
+     "what": "remade in mixed-size cubes with Voxel CubeKit (5 mm cubes, colours read from the Meshy paint): what the game draws from then on"
+    }
+   ]
+  },
+  {
+   "id": "baddie_glazed",
+   "name": "The street donut (Tefa's drawing, made 3D)",
+   "kind": "character",
+   "meshy_file": "glazed-donut-character.glb",
+   "meshy": "Downloads/DDD enemies/glazed-donut-character.glb",
+   "view": "front",
+   "cube": "baddie_glazed",
+   "in_game": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "commit": "fb475a3",
+     "what": "put in the game in mixed-size cubes (3 cm) as every street baddie: the same body for all six kinds, each with its own glaze; split into body, eyes, arms and legs so it walks and swings a hand weapon; the miniboss BIG GLAZE and the truck gunner use it too for now"
+    }
+   ]
+  }
+ ],
+ "not_in_the_game": [
+  {
+   "meshy_file": "Meshy_AI_Ashes_Bootknife_20261115_image-to-3d-texture.glb",
+   "what": "a boot knife"
+  },
+  {
+   "meshy_file": "Meshy_AI_left_hand_HR_20261127_texture (1).glb",
+   "what": "a glove (left hand)"
+  },
+  {
+   "meshy_file": "Meshy_AI_please_add_some_wear_and_tear_to_this_20261127_texture.glb",
+   "what": "a worn object (see the file)"
+  },
+  {
+   "meshy_file": "Meshy_AI_please_create_bundle_of_dynamite_with_20261127_texture.glb",
+   "what": "a bundle of dynamite"
+  },
+  {
+   "meshy_file": "Meshy_AI_please_make_a_pipe_bomb_fit_for_a_game_20261127_texture.glb",
+   "what": "a pipe bomb"
+  },
+  {
+   "meshy_file": "Meshy_AI_model_20261130_generate.glb",
+   "what": "an untitled model of 2026-11-30"
+  },
+  {
+   "meshy_file": "Meshy_AI_model_20261130_image-to-3d-texture.glb",
+   "what": "an untitled model of 2026-11-30"
+  },
+  {
+   "meshy_file": "Meshy_AI_model_20261130_image-to-3d-texture (1).glb",
+   "what": "an untitled model of 2026-11-30"
+  }
+ ]
+}
