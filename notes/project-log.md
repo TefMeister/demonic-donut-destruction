@@ -36,8 +36,14 @@ who throws grenades.
 - **The street donut**: Tefa drew a donut with arms and legs; Meshy made it 3D; it went into the game the same
   morning in cubes, as every street baddie (the same body for every kind, its own glaze each), walking on its legs
   and swinging one of 17 hand weapons.
-- **The right mouse button becomes an action button** (Tefa's idea of the day; being built): every timed event shows a ring that
+- **The right mouse button becomes an action button** (Tefa's idea of the day, built the same day): every timed event shows a ring that
   turns red, then yellow, then green. Right click works on any colour, but green scores x3, yellow x2, red x1.
-- **A guerrilla pickup truck** (being built) with a donut in a red bandana on a mounted machine gun, shooting sprinkles and
+- **A guerrilla pickup truck** (built the same day) with a donut in a red bandana on a mounted machine gun, shooting sprinkles and
   crumbs that stick to the cars and walls. Duck behind cover when its ring comes up; while you are in cover the
   other donuts wait, when you are out they charge. Cover is for boss fights only.
+
+By the end of the day everything on the list was in: the street donuts on their legs with their weapons and health
+bars, the guide (G or Tab), bigger cars and props, bullet holes, cracked car windows, falling window glass, signs and
+ad screens that spark and die, bins, boxes and car boots that stay open, BIG GLAZE and his bombs, and the guerrilla
+truck. The game's self-test passes, with a robot playing it from start to end; Tefa has not played this version yet.
+This notes repository was started the same day.
